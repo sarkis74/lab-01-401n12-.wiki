@@ -23,6 +23,23 @@ c) A notation is a way to express the amount of time that a function, action, or
 d) All of the above
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 1. Singly has only one reference while doubly has 2
 
 2. Next
