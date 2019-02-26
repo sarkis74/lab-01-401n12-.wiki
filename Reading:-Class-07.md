@@ -24,7 +24,7 @@
 
 > These are functions that have access to server side programming objects: request, response, next. All elements of the request-response cycle. With these functions we can manipulate these objects to customize data to our specifications. 
 
-https://i.imgur.com/3V0Af7s.png
+![](https://i.imgur.com/3V0Af7s.png)
 
 
 
