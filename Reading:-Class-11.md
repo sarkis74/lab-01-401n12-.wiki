@@ -19,9 +19,14 @@
 
 * URL-safe means of transmitting information between parties as a JSON object
 * Composed of Header, Payload and Signature
+* Header object comprises type of token and signing algorithm
+* Payload object is claims of JWT which are statements about an entity
+* Signature results from passing the header, payload and secret into the header signing algo
 
 **Tokens**  
 
 * Signed tokens verify integrity of claims  
 * Encrypted tokens hide those claims  
+
+
 
