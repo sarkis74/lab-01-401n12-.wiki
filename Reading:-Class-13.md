@@ -14,7 +14,7 @@
 
 > Two critical steps in using JWT securely in a web application. Send them over an encrypted channel. Verify the signature immediately. JWT is three Base64-URL strings separated by dots. 
 
-![](https://i.imgur.com/Tjuwe26.jpg)
+![](https://i.imgur.com/kIJCiCU.png)
 
 
 
